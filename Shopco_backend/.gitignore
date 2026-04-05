@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+
+# Database
+db.sqlite3
+
+# Environment variables
+.env
+
+# Media files (uploads)
+media/
+
+# Static files (collected)
+staticfiles/
+
+# Logs
+*.log
+
+# VS Code / IDE
+.vscode/
+.idea/
+
+# Test / temp files
+*.txt
